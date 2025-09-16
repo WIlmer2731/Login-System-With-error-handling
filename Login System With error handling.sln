@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Login System With error handling", "Login System With error handling\Login System With error handling.vbproj", "{B73B3DC1-D27E-4721-A88A-91870052D10A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B73B3DC1-D27E-4721-A88A-91870052D10A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B73B3DC1-D27E-4721-A88A-91870052D10A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B73B3DC1-D27E-4721-A88A-91870052D10A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B73B3DC1-D27E-4721-A88A-91870052D10A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E3D9508-FFE0-48E4-A537-B41E3393A8D0}
+	EndGlobalSection
+EndGlobal
